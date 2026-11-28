@@ -1,0 +1,10 @@
+__pycache__/
+*.db
+*.db-journal
+*.log
+*.jsonl
+scope.json
+plan.json
+report.json
+report.md
+findings.db

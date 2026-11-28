@@ -1,0 +1,24 @@
+{
+  "engagement": "lab-01",
+  "expires": "2026-12-28",
+  "owner": "Jahanzaib Yousaf",
+  "purpose": "CEH lab -- authorised targets only",
+  "targets": [
+    {
+      "host": "127.0.0.1",
+      "note": "Kali lab VM -- I own this system",
+      "ports": [
+        80,
+        443,
+        8000
+      ]
+    },
+    {
+      "host": "*.staging.example.com",
+      "note": "Staging -- written permission on file",
+      "ports": [
+        443
+      ]
+    }
+  ]
+}
